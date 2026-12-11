@@ -1,0 +1,226 @@
+{
+  "SM_Door_Dark": [
+    {
+      "no_relation_baseline": "Navigate to the dark door.",
+      "no_relation_color_only": "Navigate to the dark object.",
+      "no_relation_baseline_no_color": "Navigate to the door.",
+      "positive_baseline_ref1": "Navigate to the dark door right of the mirror.",
+      "positive_color_only_ref1": "Navigate to the dark object right of the mirror.",
+      "positive_baseline_ref2": "Navigate to the dark door left of the green plant.",
+      "positive_color_only_ref2": "Navigate to the dark object left of the green plant.",
+      "positive_baseline_combined": "Navigate to the dark door right of the mirror and left of the green plant."
+    }
+  ],
+  "SM_Desk_Main": [
+    {
+      "no_relation_baseline": "Navigate to the light gray desk.",
+      "no_relation_color_only": "Navigate to the light gray object.",
+      "no_relation_baseline_no_color": "Navigate to the gray desk.",
+      "positive_baseline_ref1": "Navigate to the light gray desk facing the black chair.",
+      "positive_color_only_ref1": "Navigate to the light gray object facing the black chair.",
+      "positive_baseline_ref2": "Navigate to the light gray desk facing the orange chair.",
+      "positive_color_only_ref2": "Navigate to the light gray object facing the orange chair.",
+      "positive_baseline_combined": "Navigate to the light gray desk facing the black chair and facing the orange chair."
+    }
+  ],
+  "SM_TV": [
+    {
+      "no_relation_baseline": "Navigate to the black TV.",
+      "no_relation_color_only": "Navigate to the black object.",
+      "no_relation_baseline_no_color": "Navigate to the TV.",
+      "positive_baseline_ref1": "Navigate to the black TV left of the blue rabbit painting.",
+      "positive_color_only_ref1": "Navigate to the black object left of the blue rabbit painting.",
+      "positive_baseline_ref2": "Navigate to the black TV right of the blue whale painting.",
+      "positive_color_only_ref2": "Navigate to the black object right of the blue whale painting.",
+      "positive_baseline_combined": "Navigate to the black TV left of the blue rabbit painting and right of the blue whale painting."
+    }
+  ],
+  "SM_Chair_Black": [
+    {
+      "no_relation_baseline": "Navigate to the black chair.",
+      "no_relation_color_only": "Navigate to the black object.",
+      "no_relation_baseline_no_color": "Navigate to the chair.",
+      "positive_baseline_ref1": "Navigate to the black chair in front of the light gray desk.",
+      "positive_color_only_ref1": "Navigate to the black object in front of the desk.",
+      "negation": "Navigate to the chair that is not orange.",
+      "positive_baseline_ref2": "Navigate to the black chair left of the orange chair.",
+      "positive_color_only_ref2": "Navigate to the black object left of the orange chair.",
+      "positive_baseline_combined": "Navigate to the black chair in front of the light gray desk and left of the orange chair."
+    }
+  ],
+  "SM_Chair_Orange": [
+    {
+      "no_relation_baseline": "Navigate to the orange chair.",
+      "no_relation_color_only": "Navigate to the orange object.",
+      "no_relation_baseline_no_color": "Navigate to the chair.",
+      "positive_baseline_ref1": "Navigate to the orange chair in front of the light gray desk.",
+      "positive_color_only_ref1": "Navigate to the orange object in front of the desk.",
+      "negation": "Navigate to the chair that is not black.",
+      "positive_baseline_ref2": "Navigate to the orange chair right of the black chair.",
+      "positive_color_only_ref2": "Navigate to the orange object right of the black chair.",
+      "positive_baseline_combined": "Navigate to the orange chair in front of the light gray desk and right of the black chair."
+    }
+  ],
+  "SM_Mirror": [
+    {
+      "no_relation_baseline": "Navigate to the mirror.",
+      "no_relation_color_only": "Navigate to the silver object.",
+      "no_relation_baseline_no_color": "Navigate to the mirror.",
+      "positive_baseline_ref1": "Navigate to the mirror left of the dark door.",
+      "positive_color_only_ref1": "Navigate to the silver object left of the dark door.",
+      "positive_baseline_ref2": "Navigate to the mirror right of the dark wood wardrobe.",
+      "positive_color_only_ref2": "Navigate to the silver object right of the wardrobe.",
+      "positive_baseline_combined": "Navigate to the mirror left of the dark door and right of the dark wood wardrobe."
+    }
+  ],
+  "SM_TrashCan": [
+    {
+      "no_relation_baseline": "Navigate to the black trash can.",
+      "no_relation_color_only": "Navigate to the black object.",
+      "no_relation_baseline_no_color": "Navigate to the trash can.",
+      "positive_baseline_ref1": "Navigate to the black trash can near the glass door.",
+      "positive_color_only_ref1": "Navigate to the black object near the glass door.",
+      "positive_baseline_ref2": "Navigate to the black trash can below the red fire extinguisher.",
+      "positive_color_only_ref2": "Navigate to the black object below the fire extinguisher.",
+      "positive_baseline_combined": "Navigate to the black trash can near the glass door and below the red fire extinguisher."
+    }
+  ],
+  "SM_Plant_Door": [
+    {
+      "no_relation_baseline": "Navigate to the green plant.",
+      "no_relation_color_only": "Navigate to the green object.",
+      "no_relation_baseline_no_color": "Navigate to the plant.",
+      "positive_baseline_ref1": "Navigate to the green plant right of the dark door.",
+      "positive_color_only_ref1": "Navigate to the green object right of the dark door.",
+      "positive_baseline_ref2": "Navigate to the green plant left of the black chair.",
+      "positive_color_only_ref2": "Navigate to the green object left of the black chair.",
+      "positive_baseline_combined": "Navigate to the green plant right of the dark door and left of the black chair."
+    }
+  ],
+  "SM_Plant_Sofa": [
+    {
+      "no_relation_baseline": "Navigate to the green plant.",
+      "no_relation_color_only": "Navigate to the green object.",
+      "no_relation_baseline_no_color": "Navigate to the plant.",
+      "positive_baseline_ref1": "Navigate to the green plant left of the light gray sofa.",
+      "positive_color_only_ref1": "Navigate to the green object left of the sofa.",
+      "positive_baseline_ref2": "Navigate to the green plant near the red pouf.",
+      "positive_color_only_ref2": "Navigate to the green object near the red pouf.",
+      "positive_baseline_combined": "Navigate to the green plant left of the light gray sofa and near the red pouf."
+    }
+  ],
+  "SM_Floor_Lamp": [
+    {
+      "no_relation_baseline": "Navigate to the black/white floor lamp.",
+      "no_relation_color_only": "Navigate to the black/white object.",
+      "no_relation_baseline_no_color": "Navigate to the floor lamp.",
+      "positive_baseline_ref1": "Navigate to the black/white floor lamp right of the light gray desk.",
+      "positive_color_only_ref1": "Navigate to the black/white object right of the desk.",
+      "positive_baseline_ref2": "Navigate to the black/white floor lamp left of the gray/wood printer table.",
+      "positive_color_only_ref2": "Navigate to the black/white object left of the printer table.",
+      "positive_baseline_combined": "Navigate to the black/white floor lamp right of the light gray desk and left of the gray/wood printer table."
+    }
+  ],
+  "SM_Printer_Table": [
+    {
+      "no_relation_baseline": "Navigate to the gray/wood printer table.",
+      "no_relation_color_only": "Navigate to the gray/wood object.",
+      "no_relation_baseline_no_color": "Navigate to the printer table.",
+      "positive_baseline_ref1": "Navigate to the gray/wood printer table under the gray/black printer.",
+      "positive_color_only_ref1": "Navigate to the gray/wood object under the gray/black printer.",
+      "positive_baseline_ref2": "Navigate to the gray/wood printer table right of the black/white floor lamp.",
+      "positive_color_only_ref2": "Navigate to the gray/wood object right of the black/whitefloor lamp.",
+      "positive_baseline_combined": "Navigate to the gray/wood printer table under the gray/black printer and right of the black/white floor lamp."
+    }
+  ],
+  "SM_Wardrobe": [
+    {
+      "no_relation_baseline": "Navigate to the dark wood wardrobe.",
+      "no_relation_color_only": "Navigate to the dark wood object.",
+      "no_relation_baseline_no_color": "Navigate to the wardrobe.",
+      "positive_baseline_ref1": "Navigate to the dark wood wardrobe left of the mirror.",
+      "positive_color_only_ref1": "Navigate to the dark wood object left of the mirror.",
+      "positive_baseline_ref2": "Navigate to the dark wood wardrobe right of the light gray sofa.",
+      "positive_color_only_ref2": "Navigate to the dark wood object right of the light gray sofa.",
+      "positive_baseline_combined": "Navigate to the dark wood wardrobe left of the mirror and right of the light gray sofa."
+    }
+  ],
+  "SM_Plant_Right": [
+    {
+      "no_relation_baseline": "Navigate to the green small plant.",
+      "no_relation_color_only": "Navigate to the green object.",
+      "no_relation_baseline_no_color": "Navigate to the small plant.",
+      "positive_baseline_ref1": "Navigate to the green small plant by the right glass door.",
+      "positive_color_only_ref1": "Navigate to the green object by the right glass door.",
+      "negation": "Navigate to the small plant that is not near trash can.",
+      "positive_baseline_ref2": "Navigate to the green small plant right of the another small green plant.",
+      "positive_color_only_ref2": "Navigate to the green object right of the another small green plant.",
+      "positive_baseline_combined": "Navigate to the green small plant by the glass right glass door and right of the green left small plant."
+    }
+  ],
+  "SM_Plant_Left": [
+    {
+      "no_relation_baseline": "Navigate to the green small plant.",
+      "no_relation_color_only": "Navigate to the green object.",
+      "no_relation_baseline_no_color": "Navigate to the small plant.",
+      "positive_baseline_ref1": "Navigate to the green small plant by the left glass door.",
+      "positive_color_only_ref1": "Navigate to the green object by the left glass door.",
+      "negation": "Navigate to the small plant that is not near right door.",
+      "positive_baseline_ref2": "Navigate to the green small plant left of the another small green plant.",
+      "positive_color_only_ref2": "Navigate to the green object left of the another small green plant.",
+      "positive_baseline_combined": "Navigate to the green small plant by the glass left glass door and left of the another small green plant."
+    }
+  ],
+  "SM_Green_Cup": [
+    {
+      "no_relation_baseline": "Navigate to the green cup.",
+      "no_relation_color_only": "Navigate to the green object.",
+      "no_relation_baseline_no_color": "Navigate to the cup.",
+      "positive_baseline_ref1": "Navigate to the green cup on the coffee table.",
+      "positive_color_only_ref1": "Navigate to the green object on the coffee table.",
+      "negation": "Navigate to the cup that is not red.",
+      "positive_baseline_ref2": "Navigate to the green cup right of the red cup.",
+      "positive_color_only_ref2": "Navigate to the green object right of the red cup.",
+      "positive_baseline_combined": "Navigate to the green cup on on the coffee table and right of the red cup."
+    }
+  ],
+  "SM_Red_Cup": [
+    {
+      "no_relation_baseline": "Navigate to the red cup.",
+      "no_relation_color_only": "Navigate to the red object.",
+      "no_relation_baseline_no_color": "Navigate to the cup.",
+      "positive_baseline_ref1": "Navigate to the red cup on the coffee table.",
+      "positive_color_only_ref1": "Navigate to the red object on the coffee table.",
+      "negation": "Navigate to the cup that is not green.",
+      "positive_baseline_ref2": "Navigate to the red cup left of the green cup.",
+      "positive_color_only_ref2": "Navigate to the red object left of the green cup.",
+      "positive_baseline_combined": "Navigate to the red cup on on the coffee table and left of the green cup."
+    }
+  ],
+  "SM_Pouf_Green": [
+    {
+      "no_relation_baseline": "Navigate to the green pouf.",
+      "no_relation_color_only": "Navigate to the green object.",
+      "no_relation_baseline_no_color": "Navigate to the pouf.",
+      "positive_baseline_ref1": "Navigate to the green pouf in front of the light gray sofa.",
+      "positive_color_only_ref1": "Navigate to the green object in front of the light gray sofa.",
+      "negation": "Navigate to the pouf that is not red.",
+      "positive_baseline_ref2": "Navigate to the green pouf right of the coffee table.",
+      "positive_color_only_ref2": "Navigate to the green object right of the coffee table.",
+      "positive_baseline_combined": "Navigate to the green pouf in in front of the light gray sofa and right of the coffee table."
+    }
+  ],
+  "SM_Pouf_Red": [
+    {
+      "no_relation_baseline": "Navigate to the red pouf.",
+      "no_relation_color_only": "Navigate to the red object.",
+      "no_relation_baseline_no_color": "Navigate to the pouf.",
+      "positive_baseline_ref1": "Navigate to the red pouf in front of the light gray sofa.",
+      "positive_color_only_ref1": "Navigate to the red object in front of the light gray sofa.",
+      "negation": "Navigate to the pouf that is not green.",
+      "positive_baseline_ref2": "Navigate to the red pouf left of the coffee table.",
+      "positive_color_only_ref2": "Navigate to the red object left of the coffee table.",
+      "positive_baseline_combined": "Navigate to the red pouf in in front of the light gray sofa and left of the coffee table."
+    }
+  ]
+}
